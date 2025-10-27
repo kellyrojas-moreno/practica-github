@@ -1,0 +1,5 @@
+$ git init   (el inicializar un repositorio,  mireme esta carpeta se crea una carpeta donde se ven los cambios)
+$cd (para buscar)
+ 
+
+
